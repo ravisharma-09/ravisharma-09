@@ -1,39 +1,15 @@
-<p align="center">
-  <img src="./assets/identity.svg" width="100%" alt="Ravi Sharma — Python / TypeScript / C++ — India. 37 repositories, 3 stars, 706 contributions, 6 followers"/>
-</p>
+<p align="center"><a href="https://www.sharmaravi.in"><img src="./assets/01-identity.svg" width="100%" alt="01 Identity — Ravi Sharma. TypeScript / Python / Next.js. CS student, India. 37 public repos, 3 stars, 706 contributions, 6 followers"/></a></p>
 
-<p align="center">
-  <b>CS student building backend & developer tools</b> · India
-</p>
+<p align="center"><a href="https://github.com/ravisharma-09?tab=repositories"><img src="./assets/02-shipped.svg" width="100%" alt="02 Recently shipped — lessonlingo, Portfolio-Ravi, commit-surgeon, northflow, back-gear-demo"/></a></p>
 
-<p align="center">
-  <sub><i>Curious about how systems work under the hood — and building reliable, practical things on top of them.</i></sub>
-</p>
+<p align="center"><img src="./assets/03-stack.svg" width="100%" alt="03 Stack — TypeScript 33%, HTML 29%, JavaScript 16%, Python 11%, CSS 9%. Next.js, React, three.js, GSAP, Tailwind, Phaser.js, FastAPI, PyTorch, Transformers, Gradio, Prisma, Git, Linux, Vitest, Vercel"/></p>
 
-<p align="center">
-  <a href="https://www.sharmaravi.in">Website</a> ·
-  <a href="https://www.linkedin.com/in/ravi-sharma-10b1a1384">LinkedIn</a> ·
-  <a href="mailto:rravisharma817@gmail.com">Email</a>
-</p>
+<p align="center"><img src="./assets/04-activity.svg" width="100%" alt="04 Activity — 706 contributions in the last 12 months, longest streak 11 days"/></p>
 
-<br/>
+<p align="center"><a href="mailto:rravisharma817@gmail.com"><img src="./assets/05-contact.svg" width="100%" alt="05 Contact — open to internships and open-source collaboration. sharmaravi.in, LinkedIn in/ravi-sharma-10b1a1384, rravisharma817@gmail.com"/></a></p>
 
-<p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="Contribution activity over the last 12 months: 706 contributions, longest streak 11 days"/>
-</p>
-
-<br/>
-
-<div align="center">
-
-| Project | What it is |
-| :-- | :-- |
-| [**devtrack-elite-tracker**](https://github.com/ravisharma-09/devtrack-elite-tracker) | Developer productivity tracker · TypeScript |
-| [**lessonlingo**](https://github.com/ravisharma-09/lessonlingo) | Language-learning tool · Python |
-| [**commit-surgeon**](https://github.com/ravisharma-09/commit-surgeon) | Operate on messy git histories · Python |
-| [**Portfolio-Ravi**](https://github.com/ravisharma-09/Portfolio-Ravi) | Game-style portfolio, ~35 hrs of work · JavaScript |
-| [**143_civilizations**](https://github.com/ravisharma-09/143_civilizations) | Structured data & logic systems · TypeScript |
-
-<sub>Currently exploring backend architecture, system design and open-source infrastructure.</sub>
-
-</div>
+<p align="center"><sub>
+<a href="https://www.sharmaravi.in">sharmaravi.in</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ravi-sharma-10b1a1384">linkedin</a> &nbsp;·&nbsp;
+<a href="mailto:rravisharma817@gmail.com">email</a>
+</sub></p>
