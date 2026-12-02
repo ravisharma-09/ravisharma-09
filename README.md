@@ -1,15 +1,6 @@
-# ⚡ Ravi Sharma
-
-```bash
-❯ whoami
-ravi-sharma
-
-❯ cat about.txt
-Computer Science student focused on building, learning, and experimenting.
-Drawn to backend engineering, developer tools, automation, and open-source.
-Driven by a curiosity to understand how systems work under the hood and
-a builder mindset to craft reliable, practical solutions.
-```
+<p align="center">
+  <img src="./terminal.svg" alt="ravisharma-09 terminal card: Ravi Sharma, 37 repos, 705 contributions, India" width="100%"/>
+</p>
 
 ## 🛠️ Tech Stack & Tools
 
@@ -42,13 +33,6 @@ technologies = [ "Node.js", "React", "Firebase", "Tailwind CSS", "Git" ]
 *   Build scalable backend tools that solve real problems.
 *   Contribute to open-source developer infrastructure.
 *   Refine my engineering skills by exploring new technology paradigms.
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ravisharma-09&theme=radical" height="150" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ravisharma-09&theme=radical&hide_border=true" height="150" alt="GitHub Streak Stats"/>
-</p>
 
 ## 📫 Contact
 
