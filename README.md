@@ -19,7 +19,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/activity.svg" width="100%" alt="Contribution activity over the last 12 months: 706 contributions, longest streak 11 days"/>
+  <img src="./assets/contributions.svg" width="100%" alt="Contribution activity over the last 12 months: 706 contributions, longest streak 11 days"/>
 </p>
 
 <br/>
