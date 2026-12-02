@@ -1,45 +1,33 @@
 <p align="center">
-  <img src="./terminal.svg" alt="ravisharma-09 terminal card: Ravi Sharma, 37 repos, 705 contributions, India" width="100%"/>
+  <img src="./assets/hero.svg" width="100%" alt="neofetch: Ravi Sharma, CS student, backend and dev tools, 37 repos, 706 contributions, India"/>
 </p>
 
-## 🛠️ Tech Stack & Tools
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="cat about.txt: CS student into backend engineering, developer tools, automation and open-source. Goals: scalable backend tools, open-source infrastructure, system design"/>
+</p>
 
-```python
-languages = [ "Python", "JavaScript", "TypeScript", "C++" ]
-technologies = [ "Node.js", "React", "Firebase", "Tailwind CSS", "Git" ]
-```
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="skill-scan: Python, JavaScript, TypeScript, C++; tools Node.js, React, Firebase, Tailwind, Git, Linux, Docker, Astro"/>
+</p>
 
-## 🚀 Projects
+<p align="center">
+  <a href="https://github.com/ravisharma-09?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="ls ~/projects: devtrack-elite-tracker, lessonlingo, commit-surgeon, Portfolio-Ravi, 143_civilizations, h2o, hostel-attendance"/></a>
+</p>
 
-*   **[DevTrack – Elite Tracker](https://github.com/ravisharma-09/devtrack-elite-tracker)**  
-    > A developer productivity tracker built with TypeScript.
+<p align="center">
+  <a href="https://github.com/ravisharma-09/devtrack-elite-tracker"><code>devtrack</code></a> ·
+  <a href="https://github.com/ravisharma-09/lessonlingo"><code>lessonlingo</code></a> ·
+  <a href="https://github.com/ravisharma-09/commit-surgeon"><code>commit-surgeon</code></a> ·
+  <a href="https://github.com/ravisharma-09/Portfolio-Ravi"><code>portfolio</code></a> ·
+  <a href="https://github.com/ravisharma-09/143_civilizations"><code>143_civilizations</code></a> ·
+  <a href="https://github.com/ravisharma-09/h2o"><code>h2o</code></a> ·
+  <a href="https://github.com/ravisharma-09/hostel-attendance"><code>hostel-attendance</code></a>
+</p>
 
-*   **[143 Civilizations](https://github.com/ravisharma-09/143_civilizations)**  
-    > An experimental TypeScript project exploring structured data and logic systems.
+<p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="git log heatmap: 706 contributions in the last year, longest streak 11 days"/>
+</p>
 
-*   **[My-Portfoilo](https://github.com/ravisharma-09/Portfolio-Ravi)**  
-    > my Portfolio game based took around 35 hr to make
-
-*   **[Linkipin](https://github.com/ravisharma-09/linkipin)**  
-    > A lightweight HTML project focused on clean webpage structure and layout.
-
-## 🧠 What I'm Learning
-
-*   Deepening knowledge of backend architectures and data processing.
-*   Studying system-level design and automation workflows.
-
-## 🎯 Goals
-
-*   Build scalable backend tools that solve real problems.
-*   Contribute to open-source developer infrastructure.
-*   Refine my engineering skills by exploring new technology paradigms.
-
-## 📫 Contact
-
-```bash
-❯ curl -X GET https://api.ravisharma.dev/contact
-{
-  "email": "rravisharma817@gmail.com",
-  "github": "https://github.com/ravisharma-09"
-}
-```
+<p align="center">
+  <a href="mailto:rravisharma817@gmail.com"><img src="./assets/contact.svg" width="100%" alt="contact: rravisharma817@gmail.com, github.com/ravisharma-09, open to internships, open-source and collabs"/></a>
+</p>
