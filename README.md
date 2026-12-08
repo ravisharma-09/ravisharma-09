@@ -5,6 +5,6 @@
 <p align="center"><sub>
 <a href="https://www.sharmaravi.in">sharmaravi.in</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ravi-sharma-10b1a1384">linkedin</a> &nbsp;·&nbsp;
-<a href="mailto:rravisharma817@gmail.com">email </a> &nbsp;·&nbsp;
+<a href="mailto:rravisharma817@gmail.com">email</a> &nbsp;·&nbsp;
 <a href="https://github.com/ravisharma-09?tab=repositories">repositories</a>
 </sub></p>
