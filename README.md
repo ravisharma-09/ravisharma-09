@@ -1,8 +1,8 @@
 # Ravi Sharma
 
-Second-year CS student in Bengaluru. I build LLM/RAG apps and Node.js + PostgreSQL backends, and contribute to openSUSE.
+I build LLM/RAG apps and Node.js + PostgreSQL backends, and contribute to openSUSE. I enjoy tracing hard bugs in large codebases and working through code review with a team.
 
-**Open to a remote internship: available now, 20–30 hours a week.** [Email me](mailto:rravisharma817@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rravisharma) · [sharmaravi.in](https://www.sharmaravi.in)
+**Open to software engineering and AI internships.** [Email me](mailto:rravisharma817@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rravisharma) · [sharmaravi.in](https://www.sharmaravi.in)
 
 | Project | What it is | Built with |
 |---|---|---|
